@@ -1,17 +1,26 @@
-# Contribution [#]: [Issue Title]
+# Contribution [1]: [Moving editor tools around doesn't update indentation]
 
-**Contribution Number:** [1 / 2 / 3]  
-**Student:** [Your Name]  
-**Issue:** [GitHub issue link]  
-**Status:** [Phase I / Phase II / Phase III / Phase IV] [In Progress / Complete]
+**Contribution Number:** [1]  
+**Student:** [Jose Ramos]  
+**Issue:** [https://github.com/streetwriters/notesnook/issues/4350]  
+**Status:** [Phase I]
 
 ---
 
 ## Why I Chose This Issue
 
-[1-2 paragraphs explaining why this issue interests you, how it matches your skills/learning goals, what you hope to learn]
+I chose issue #4350 "Moving editor tools around doesn't update indentation" because it directly aligns with my hands-on experience fixing UI and layout issues as a web development student assistant at UTRGV. Layout inconsistencies like this are something I deal with regularly at work, so I feel confident I can understand and reproduce the problem quickly.
 
----
+I'm interested because:
+1. The bug is isolated to the toolbar UI component, making it contained and approachable.
+2. My experiece with layout-related fixes gives me a better understanding why the indentation state isn't resetting correctly.
+3. It's labeled "good first issue", which maintainers will be more open to guiding me through contributing.
+4. I want to learn how to properly reproduce a bug, trace it through a real codebase, and submit a clean, professional PR.
+
+From reading the issue thread, I understand the problem is that when a toolbar item is moved out of a subgroup into its parent, the indentation visually remains as if it's still nested — even though functionally everything works fine. It's a UI state sync issue that affects the settings experience.
+
+I've already left a comment on the issue introducing myself and confirming it's still open and unassigned.
+--
 
 ## Understanding the Issue
 
